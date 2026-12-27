@@ -1,0 +1,6 @@
+tcost  일치: True
+pme    일치: True
+years  일치: True
+기대값을 1e-6 비틀면 일치: False
+기대값을 1e-12 비틀면 일치: True
+벡터 묶음 25개: cases, ips_default, breakeven, fee_to_bp, plus1 …

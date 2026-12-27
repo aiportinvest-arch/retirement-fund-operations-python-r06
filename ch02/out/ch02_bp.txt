@@ -1,0 +1,19 @@
+쟁점 7 개, 두 표본 모두 통과 4 개
+기울기 krw: 1.0381
+기울기 usd: 1.0327
+추가 비용 +1bp: 바뀐 칸 2개
+   G2R   krw   -71.4bp -> bad
+   G1    krw  -144.9bp -> bad
+추가 비용 -14bp: 바뀐 칸 1개
+   G1    krw  -129.3bp -> bad
+추가 비용 +40bp: 바뀐 칸 3개
+   G2R   krw  -111.9bp -> bad
+   G1    krw  -185.4bp -> bad
+   AUTO  krw  +102.1bp -> neu
+추가 비용 +110bp: 바뀐 칸 5개
+   G2R   krw  -184.6bp -> bad
+   G1    krw  -258.1bp -> bad
+   W3    krw   +17.0bp -> neu
+   AUTO  krw   +29.4bp -> neu
+   AUTO  usd   +18.4bp -> neu
+화면 함수와 최대 차이(+110bp): 0.0e+00 bp

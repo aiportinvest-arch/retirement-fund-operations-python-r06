@@ -3,7 +3,7 @@ import json, os, sys
 from pathlib import Path
 
 if not os.environ.get("AIPORT_ROOT"):
-    print("AIPORT_ROOT 가 없다. chNN/out/ 의 출력을 읽는다.")
+    print("AIPORT_ROOT 가 없다. ch08/out/ 의 출력을 읽는다.")
     sys.exit(2)
 SRC = Path(os.environ["AIPORT_ROOT"]) / "src"
 VEC = json.loads((SRC / "vectors.json").read_text("utf-8"))["plus2"]["pace"]

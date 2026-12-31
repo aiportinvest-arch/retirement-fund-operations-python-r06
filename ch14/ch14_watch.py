@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(os.environ.get("AIPORT_ROOT", ""))
 FR, DATA = ROOT / "src" / "app" / "fr.js", ROOT / "src" / "data" / "data.json"
 if not FR.is_file() or not DATA.is_file():
-    print("사이트 소스가 없으면 chNN/out/ 출력을 읽는다")
+    print("사이트 소스가 없으면 ch14/out/ 출력을 읽는다")
     sys.exit(2)
 P = json.loads(DATA.read_text(encoding="utf-8"))["panel"]["krw"]
 F = [row[:4] for row in P["r"]]
